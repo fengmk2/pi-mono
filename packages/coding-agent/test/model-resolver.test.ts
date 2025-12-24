@@ -1,5 +1,5 @@
 import type { Model } from "@mariozechner/pi-ai";
-import { describe, expect, test } from "vitest";
+import { describe, expect, test } from "@voidzero-dev/vite-plus/test";
 import { parseModelPattern } from "../src/core/model-resolver.js";
 
 // Mock models for testing

@@ -1,10 +1,13 @@
 name: CI
 
+env:
+  VP_TOKEN: ${{ secrets.VP_TOKEN }}
+
 on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    # branches: [main]
 
 concurrency:
   group: ci-${{ github.ref }}

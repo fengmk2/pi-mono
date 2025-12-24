@@ -2,7 +2,7 @@
  * Verify the documentation example from hooks.md compiles and works.
  */
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import type { HookAPI } from "../src/core/hooks/index.js";
 import type { CompactionEntry } from "../src/core/session-manager.js";
 

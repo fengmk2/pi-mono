@@ -1,9 +1,9 @@
 import type { AppMessage } from "@mariozechner/pi-agent-core";
 import type { AssistantMessage, Usage } from "@mariozechner/pi-ai";
 import { getModel } from "@mariozechner/pi-ai";
+import { describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { readFileSync } from "fs";
 import { join } from "path";
-import { describe, expect, it } from "vitest";
 import {
 	type CompactionSettings,
 	calculateContextTokens,
