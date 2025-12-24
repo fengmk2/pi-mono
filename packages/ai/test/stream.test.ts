@@ -1,9 +1,9 @@
 import { Type } from "@sinclair/typebox";
+import { afterAll, beforeAll, describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { type ChildProcess, execSync, spawn } from "child_process";
 import { readFileSync } from "fs";
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { getModel } from "../src/models.js";
 import { complete, resolveApiKey, stream } from "../src/stream.js";
 import type { Api, Context, ImageContent, Model, OptionsForApi, Tool, ToolResultMessage } from "../src/types.js";

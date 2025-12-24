@@ -14,7 +14,7 @@
 		"build": "tsgo -p tsconfig.build.json",
 		"dev": "tsgo -p tsconfig.build.json --watch --preserveWatchOutput",
 		"check": "tsgo --noEmit",
-		"test": "vitest --run",
+		"test": "vite test --run",
 		"prepublishOnly": "npm run clean && npm run build"
 	},
 	"dependencies": {
@@ -41,6 +41,7 @@
 	"devDependencies": {
 		"@types/node": "^24.3.0",
 		"typescript": "^5.7.3",
-		"vitest": "^4.0.2"
+		"vitest": "npm:@voidzero-dev/vite-plus-test@latest",
+		"@voidzero-dev/vite-plus": "latest"
 	}
 }

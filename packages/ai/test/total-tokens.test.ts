@@ -12,7 +12,7 @@
  * - Other OpenAI-compatible providers: Uses native total_tokens field
  */
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { getModel } from "../src/models.js";
 import { complete, resolveApiKey } from "../src/stream.js";
 import type { Api, Context, Model, OptionsForApi, Usage } from "../src/types.js";

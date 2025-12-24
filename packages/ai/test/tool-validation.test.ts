@@ -6,7 +6,7 @@ import addFormatsModule from "ajv-formats";
 const Ajv = (AjvModule as any).default || AjvModule;
 const addFormats = (addFormatsModule as any).default || addFormatsModule;
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import type { AgentTool } from "../src/agent/types.js";
 
 describe("Tool Validation with TypeBox and AJV", () => {

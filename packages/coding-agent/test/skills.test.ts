@@ -1,6 +1,6 @@
+import { describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { homedir } from "os";
 import { join, resolve } from "path";
-import { describe, expect, it } from "vitest";
 import { formatSkillsForPrompt, loadSkills, loadSkillsFromDir, type Skill } from "../src/core/skills.js";
 
 const fixturesDir = resolve(__dirname, "fixtures/skills");
